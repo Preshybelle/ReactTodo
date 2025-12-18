@@ -1,0 +1,158 @@
+body {
+  background-color: rgb(238, 232, 220);
+  font-family: Roboto, sans-serif;
+  padding: 1rem;
+}
+
+@media (max-width: 950px) {
+  .todo-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  body {
+    grid-template-columns: 1fr;
+  }
+
+  .todo-container {
+    margin-left: 0;
+    margin-top: 1rem;
+  }
+}
+
+
+.todo-form {
+  background-image: url(public/assets/background-1.png);
+  padding: 1.25rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 1.25rem;
+  max-width: 25rem;
+}
+
+.todo-form input,
+.todo-form textarea,
+.todo-form select {
+  width: 90%;
+  padding: 0.625rem;
+  margin-top: 0.625rem;
+  border: 1px solid #53095a;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 8px 14px;
+  border: 1px solid #53095a;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  margin-right: 0.32rem;
+}
+
+.add-btn { 
+  background: #53095a; 
+  margin-top: 0.63rem; 
+}
+
+.controls {
+  margin-bottom: 2rem;
+}
+
+.controls button {
+  background: transparent;
+  color: #53095a;
+  border: 1px solid #53095a;
+}
+
+.todo-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-left: 2rem;
+  margin-top: 5rem;
+}
+
+.todo {
+  background-color: #e2e2e2;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  margin-right: 0.75rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+  max-width: 25rem;
+  border-left: 8px solid;
+}
+
+.todo h3 {
+  margin: 0 0 8px;
+}
+
+.todo small {
+  display: block;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.card-buttons {
+  margin-top: 10px;
+}
+
+.todo.low { border-color: #1b9236; }
+.todo.medium { border-color: #cfa21b; }
+.todo.high { border-color: #e01a2d; }
+
+.edit-btn {
+  background: #0b8092;
+  border: none;
+}
+
+.delete-btn {
+  background: #85131e;
+  border: none;
+}
+
+.todo.done {
+  background-color: #c6ebcf;
+  border-left-color: #16812f;
+}
+
+.todo.overdue {
+  background-color: #f7cdd0;
+  border-left-color: #c02a39;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background-color: #f4faf6;
+  padding: 1.5rem;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.modal input,
+.modal textarea,
+.modal select {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid #53095a;
+  border-radius: 6px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
